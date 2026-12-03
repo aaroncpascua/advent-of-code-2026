@@ -3,7 +3,7 @@ use std::fs;
 fn main() {
     let color_string = "roygbv";
 
-    let color_char: Vec<char> = color_string.repeat(1000).chars().collect();
+    let color_char: Vec<char> = color_string.repeat(90000000).chars().collect();
 
     let program = fs::read_to_string("C:\\Programming\\adventofcode\\day2\\input.txt")
         .expect("Failed to read file");
